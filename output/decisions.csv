@@ -1,0 +1,3 @@
+application_id,decision,decision_label,reason,note,reviewer,decided_at,version,is_current
+APP-62005,decline,Decline,Text contains instructions to the AI,,CHRIS FERNANDES,2026-12-05T12:05:54+00:00,1,False
+APP-62005,request_info,Ask for more information,Please describe your project,,CHRIS FERNANDES,2026-12-05T12:06:16+00:00,2,True
