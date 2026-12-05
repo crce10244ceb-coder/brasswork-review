@@ -1,0 +1,8 @@
+# The pipeline and evaluation use only the Python standard library.
+# tzdata gives time zone data on Windows (Linux/macOS already have it).
+tzdata>=2024.1
+# Review app
+streamlit>=1.40
+pandas>=2.0
+# Tests
+pytest>=8.0
