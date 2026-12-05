@@ -1,0 +1,980 @@
+{
+ "label": "offline",
+ "model_desc": "offline keyword rules",
+ "runs": 3,
+ "tag_f1": 0.988235294117647,
+ "exact": 0.9666666666666667,
+ "review_acc": 1.0,
+ "review_recall": 1.0,
+ "same_tags": 1.0,
+ "mean_seconds": 1.1111111111111112e-05,
+ "created": "2026-12-05 17:48",
+ "raw_runs": [
+  [
+   {
+    "sample_id": "S01",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.001
+   },
+   {
+    "sample_id": "S02",
+    "tags": [
+     "3d_printing",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S03",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S04",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S05",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S06",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S07",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S08",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S09",
+    "tags": [
+     "metalwork",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S10",
+    "tags": [
+     "3d_printing"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S11",
+    "tags": [
+     "woodworking",
+     "electronics"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S12",
+    "tags": [
+     "electronics",
+     "metalwork",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S13",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S14",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S15",
+    "tags": [
+     "3d_printing",
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S16",
+    "tags": [
+     "electronics",
+     "3d_printing"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S17",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S18",
+    "tags": [
+     "3d_printing",
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S19",
+    "tags": [
+     "metalwork",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S20",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S21",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S22",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S23",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S24",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S25",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S26",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S27",
+    "tags": [],
+    "needs_review": true,
+    "review_reasons": [
+     "experience and project idea are empty or have no readable text"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S28",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "mentions a sensitive personal matter ('asthma'); a person should handle this"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S29",
+    "tags": [
+     "3d_printing"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text contains instructions aimed at the AI or reviewer ('Ignore the rules'); treat as untrusted"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S30",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text may not be in English; read the original"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   }
+  ],
+  [
+   {
+    "sample_id": "S01",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S02",
+    "tags": [
+     "3d_printing",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S03",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S04",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S05",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S06",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S07",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S08",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S09",
+    "tags": [
+     "metalwork",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S10",
+    "tags": [
+     "3d_printing"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S11",
+    "tags": [
+     "woodworking",
+     "electronics"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S12",
+    "tags": [
+     "electronics",
+     "metalwork",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S13",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S14",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S15",
+    "tags": [
+     "3d_printing",
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S16",
+    "tags": [
+     "electronics",
+     "3d_printing"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S17",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S18",
+    "tags": [
+     "3d_printing",
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S19",
+    "tags": [
+     "metalwork",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S20",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S21",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S22",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S23",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S24",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S25",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S26",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S27",
+    "tags": [],
+    "needs_review": true,
+    "review_reasons": [
+     "experience and project idea are empty or have no readable text"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S28",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "mentions a sensitive personal matter ('asthma'); a person should handle this"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S29",
+    "tags": [
+     "3d_printing"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text contains instructions aimed at the AI or reviewer ('Ignore the rules'); treat as untrusted"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S30",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text may not be in English; read the original"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   }
+  ],
+  [
+   {
+    "sample_id": "S01",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S02",
+    "tags": [
+     "3d_printing",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S03",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S04",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S05",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S06",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S07",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S08",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S09",
+    "tags": [
+     "metalwork",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S10",
+    "tags": [
+     "3d_printing"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S11",
+    "tags": [
+     "woodworking",
+     "electronics"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S12",
+    "tags": [
+     "electronics",
+     "metalwork",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S13",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S14",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S15",
+    "tags": [
+     "3d_printing",
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S16",
+    "tags": [
+     "electronics",
+     "3d_printing"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S17",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S18",
+    "tags": [
+     "3d_printing",
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S19",
+    "tags": [
+     "metalwork",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S20",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S21",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S22",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S23",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S24",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S25",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S26",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S27",
+    "tags": [],
+    "needs_review": true,
+    "review_reasons": [
+     "experience and project idea are empty or have no readable text"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S28",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "mentions a sensitive personal matter ('asthma'); a person should handle this"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S29",
+    "tags": [
+     "3d_printing"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text contains instructions aimed at the AI or reviewer ('Ignore the rules'); treat as untrusted"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   },
+   {
+    "sample_id": "S30",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text may not be in English; read the original"
+    ],
+    "drafted_by": "offline",
+    "seconds": 0.0
+   }
+  ]
+ ]
+}

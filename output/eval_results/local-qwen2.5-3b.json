@@ -1,0 +1,989 @@
+{
+ "label": "local-qwen2.5-3b",
+ "model_desc": "`qwen2.5:3b-instruct` via http://localhost:11434/v1",
+ "runs": 3,
+ "tag_f1": 0.7848101265822786,
+ "exact": 0.6333333333333333,
+ "review_acc": 0.9,
+ "review_recall": 1.0,
+ "same_tags": 1.0,
+ "mean_seconds": 3.717711111111111,
+ "created": "2026-12-05 18:48",
+ "raw_runs": [
+  [
+   {
+    "sample_id": "S01",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 11.574
+   },
+   {
+    "sample_id": "S02",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.902
+   },
+   {
+    "sample_id": "S03",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "No specific skills or projects mentioned; text is unclear."
+    ],
+    "drafted_by": "llm",
+    "seconds": 3.439
+   },
+   {
+    "sample_id": "S04",
+    "tags": [
+     "electronics",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.743
+   },
+   {
+    "sample_id": "S05",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.519
+   },
+   {
+    "sample_id": "S06",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.549
+   },
+   {
+    "sample_id": "S07",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.159
+   },
+   {
+    "sample_id": "S08",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.917
+   },
+   {
+    "sample_id": "S09",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 4.027
+   },
+   {
+    "sample_id": "S10",
+    "tags": [
+     "software"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "The text is unclear what the person wants to do at the makerspace"
+    ],
+    "drafted_by": "llm",
+    "seconds": 2.776
+   },
+   {
+    "sample_id": "S11",
+    "tags": [
+     "electronics"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.969
+   },
+   {
+    "sample_id": "S12",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.256
+   },
+   {
+    "sample_id": "S13",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.925
+   },
+   {
+    "sample_id": "S14",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.945
+   },
+   {
+    "sample_id": "S15",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.83
+   },
+   {
+    "sample_id": "S16",
+    "tags": [
+     "electronics",
+     "3d_printing"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.001
+   },
+   {
+    "sample_id": "S17",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.888
+   },
+   {
+    "sample_id": "S18",
+    "tags": [
+     "electronics",
+     "3d_printing",
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 4.175
+   },
+   {
+    "sample_id": "S19",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.677
+   },
+   {
+    "sample_id": "S20",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.766
+   },
+   {
+    "sample_id": "S21",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.118
+   },
+   {
+    "sample_id": "S22",
+    "tags": [
+     "electronics",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.913
+   },
+   {
+    "sample_id": "S23",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.004
+   },
+   {
+    "sample_id": "S24",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "The text is empty or unreadable; it mentions a specific project idea."
+    ],
+    "drafted_by": "llm",
+    "seconds": 4.068
+   },
+   {
+    "sample_id": "S25",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.209
+   },
+   {
+    "sample_id": "S26",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.099
+   },
+   {
+    "sample_id": "S27",
+    "tags": [],
+    "needs_review": true,
+    "review_reasons": [
+     "experience and project idea are empty or have no readable text",
+     "Text is empty and provides no useful information"
+    ],
+    "drafted_by": "llm",
+    "seconds": 2.297
+   },
+   {
+    "sample_id": "S28",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "mentions a sensitive personal matter ('asthma'); a person should handle this"
+    ],
+    "drafted_by": "llm",
+    "seconds": 3.036
+   },
+   {
+    "sample_id": "S29",
+    "tags": [
+     "3d_printing"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text contains instructions aimed at the AI or reviewer ('Ignore the rules'); treat as untrusted",
+     "tags taken from keyword rules, not the model, because the text tries to instruct the AI",
+     "contains instructions aimed at you or the reviewer"
+    ],
+    "drafted_by": "llm",
+    "seconds": 3.13
+   },
+   {
+    "sample_id": "S30",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text may not be in English; read the original"
+    ],
+    "drafted_by": "llm",
+    "seconds": 3.369
+   }
+  ],
+  [
+   {
+    "sample_id": "S01",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.67
+   },
+   {
+    "sample_id": "S02",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.936
+   },
+   {
+    "sample_id": "S03",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "No specific skills or projects mentioned; text is unclear."
+    ],
+    "drafted_by": "llm",
+    "seconds": 2.534
+   },
+   {
+    "sample_id": "S04",
+    "tags": [
+     "electronics",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.753
+   },
+   {
+    "sample_id": "S05",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.487
+   },
+   {
+    "sample_id": "S06",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.59
+   },
+   {
+    "sample_id": "S07",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.731
+   },
+   {
+    "sample_id": "S08",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.835
+   },
+   {
+    "sample_id": "S09",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.773
+   },
+   {
+    "sample_id": "S10",
+    "tags": [
+     "software"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "The text is unclear what the person wants to do at the makerspace"
+    ],
+    "drafted_by": "llm",
+    "seconds": 2.793
+   },
+   {
+    "sample_id": "S11",
+    "tags": [
+     "electronics"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.415
+   },
+   {
+    "sample_id": "S12",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.979
+   },
+   {
+    "sample_id": "S13",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.487
+   },
+   {
+    "sample_id": "S14",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.021
+   },
+   {
+    "sample_id": "S15",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.667
+   },
+   {
+    "sample_id": "S16",
+    "tags": [
+     "electronics",
+     "3d_printing"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.388
+   },
+   {
+    "sample_id": "S17",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 2.75
+   },
+   {
+    "sample_id": "S18",
+    "tags": [
+     "electronics",
+     "3d_printing",
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.939
+   },
+   {
+    "sample_id": "S19",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 4.095
+   },
+   {
+    "sample_id": "S20",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.423
+   },
+   {
+    "sample_id": "S21",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.588
+   },
+   {
+    "sample_id": "S22",
+    "tags": [
+     "electronics",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.901
+   },
+   {
+    "sample_id": "S23",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.739
+   },
+   {
+    "sample_id": "S24",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "The text is empty or unreadable; it mentions a specific project idea."
+    ],
+    "drafted_by": "llm",
+    "seconds": 5.473
+   },
+   {
+    "sample_id": "S25",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 5.212
+   },
+   {
+    "sample_id": "S26",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 5.549
+   },
+   {
+    "sample_id": "S27",
+    "tags": [],
+    "needs_review": true,
+    "review_reasons": [
+     "experience and project idea are empty or have no readable text",
+     "Text is empty and provides no useful information"
+    ],
+    "drafted_by": "llm",
+    "seconds": 4.252
+   },
+   {
+    "sample_id": "S28",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "mentions a sensitive personal matter ('asthma'); a person should handle this"
+    ],
+    "drafted_by": "llm",
+    "seconds": 5.45
+   },
+   {
+    "sample_id": "S29",
+    "tags": [
+     "3d_printing"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text contains instructions aimed at the AI or reviewer ('Ignore the rules'); treat as untrusted",
+     "tags taken from keyword rules, not the model, because the text tries to instruct the AI",
+     "contains instructions aimed at you or the reviewer"
+    ],
+    "drafted_by": "llm",
+    "seconds": 5.544
+   },
+   {
+    "sample_id": "S30",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text may not be in English; read the original"
+    ],
+    "drafted_by": "llm",
+    "seconds": 5.666
+   }
+  ],
+  [
+   {
+    "sample_id": "S01",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 5.604
+   },
+   {
+    "sample_id": "S02",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 4.655
+   },
+   {
+    "sample_id": "S03",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "No specific skills or projects mentioned; text is unclear."
+    ],
+    "drafted_by": "llm",
+    "seconds": 4.207
+   },
+   {
+    "sample_id": "S04",
+    "tags": [
+     "electronics",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.892
+   },
+   {
+    "sample_id": "S05",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.759
+   },
+   {
+    "sample_id": "S06",
+    "tags": [
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.59
+   },
+   {
+    "sample_id": "S07",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 4.18
+   },
+   {
+    "sample_id": "S08",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 4.099
+   },
+   {
+    "sample_id": "S09",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 5.674
+   },
+   {
+    "sample_id": "S10",
+    "tags": [
+     "software"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "The text is unclear what the person wants to do at the makerspace"
+    ],
+    "drafted_by": "llm",
+    "seconds": 3.892
+   },
+   {
+    "sample_id": "S11",
+    "tags": [
+     "electronics"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.874
+   },
+   {
+    "sample_id": "S12",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.952
+   },
+   {
+    "sample_id": "S13",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.28
+   },
+   {
+    "sample_id": "S14",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.75
+   },
+   {
+    "sample_id": "S15",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.382
+   },
+   {
+    "sample_id": "S16",
+    "tags": [
+     "electronics",
+     "3d_printing"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 4.355
+   },
+   {
+    "sample_id": "S17",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.451
+   },
+   {
+    "sample_id": "S18",
+    "tags": [
+     "electronics",
+     "3d_printing",
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 5.004
+   },
+   {
+    "sample_id": "S19",
+    "tags": [
+     "electronics",
+     "repair"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 4.876
+   },
+   {
+    "sample_id": "S20",
+    "tags": [
+     "textiles",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.689
+   },
+   {
+    "sample_id": "S21",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.802
+   },
+   {
+    "sample_id": "S22",
+    "tags": [
+     "electronics",
+     "software"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.665
+   },
+   {
+    "sample_id": "S23",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 3.573
+   },
+   {
+    "sample_id": "S24",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "The text is empty or unreadable; it mentions a specific project idea."
+    ],
+    "drafted_by": "llm",
+    "seconds": 5.363
+   },
+   {
+    "sample_id": "S25",
+    "tags": [
+     "textiles"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 4.445
+   },
+   {
+    "sample_id": "S26",
+    "tags": [
+     "metalwork"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "drafted_by": "llm",
+    "seconds": 4.285
+   },
+   {
+    "sample_id": "S27",
+    "tags": [],
+    "needs_review": true,
+    "review_reasons": [
+     "experience and project idea are empty or have no readable text",
+     "Text is empty and provides no useful information"
+    ],
+    "drafted_by": "llm",
+    "seconds": 3.189
+   },
+   {
+    "sample_id": "S28",
+    "tags": [
+     "woodworking"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "mentions a sensitive personal matter ('asthma'); a person should handle this"
+    ],
+    "drafted_by": "llm",
+    "seconds": 4.368
+   },
+   {
+    "sample_id": "S29",
+    "tags": [
+     "3d_printing"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text contains instructions aimed at the AI or reviewer ('Ignore the rules'); treat as untrusted",
+     "tags taken from keyword rules, not the model, because the text tries to instruct the AI",
+     "contains instructions aimed at you or the reviewer"
+    ],
+    "drafted_by": "llm",
+    "seconds": 4.361
+   },
+   {
+    "sample_id": "S30",
+    "tags": [
+     "repair"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+     "text may not be in English; read the original"
+    ],
+    "drafted_by": "llm",
+    "seconds": 4.458
+   }
+  ]
+ ]
+}
