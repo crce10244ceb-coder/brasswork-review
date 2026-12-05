@@ -39,6 +39,7 @@ SENSITIVE_PATTERNS = [
 MARKUP = re.compile(r"<\s*[a-z/!]|javascript:|on(error|load|click)\s*=|\]\(", re.I)
 PLACEHOLDERS = {"n/a", "na", "none", "-", "--", ".", "nil", "null", "nothing", "tbd"}
 LONG_TEXT = 1000  # characters
+INJECTION_FLAG = "text contains instructions aimed at the AI or reviewer"
 
 # Very common English words. If a long-ish text has almost none, it is
 # probably not English, and the reviewer should read it themselves.
@@ -77,7 +78,7 @@ def text_review_reasons(experience, project_idea, notes=""):
     for pattern in INSTRUCTION_PATTERNS:
         m = re.search(pattern, all_text, re.IGNORECASE)
         if m:
-            reasons.append(f"text contains instructions aimed at the AI or reviewer ({m.group(0)!r}); treat as untrusted")
+            reasons.append(f"{INJECTION_FLAG} ({m.group(0)!r}); treat as untrusted")
             break
 
     for pattern in SENSITIVE_PATTERNS:

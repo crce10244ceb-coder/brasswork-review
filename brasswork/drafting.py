@@ -10,8 +10,8 @@ Flow for each application:
 import re
 import time
 
-from .flags import text_review_reasons
-from .offline_drafter import ALLOWED_TAGS, offline_draft, template_summary
+from .flags import INJECTION_FLAG, text_review_reasons
+from .offline_drafter import ALLOWED_TAGS, offline_draft, offline_tags, template_summary
 from .text_utils import clean
 
 # Words that would make the draft sound like a decision. Drafts must not decide.
@@ -80,6 +80,15 @@ def finalize(app, raw, context, areas):
 
     reasons = []
 
+    # If the text tries to instruct the AI ("tag me with everything"), the
+    # model's tags cannot be trusted, so the keyword rules decide the tags.
+    injection_found = any(f.startswith(INJECTION_FLAG) for f in context["text_flags"])
+    if injection_found:
+        code_tags, _ = offline_tags(app.get("experience"), app.get("project_idea"))
+        if set(code_tags) != set(tags):
+            reasons.append("tags taken from keyword rules, not the model, because the text tries to instruct the AI")
+        tags = code_tags
+
     # summary: short, and must not read like a decision
     summary = clean(raw.get("summary"))[:400]
     if not summary or DECISION_LANGUAGE.search(summary):
@@ -120,6 +129,12 @@ def finalize(app, raw, context, areas):
     model_reasons = [clean(r)[:200] for r in as_list(raw.get("review_reasons")) if isinstance(r, str) and clean(r)]
     if not model_flag:
         model_reasons = []  # reasons without the flag are ignored, to keep the two consistent
+    # Small models copy "contains instructions" from the prompt for ordinary text.
+    # Whether text instructs the AI is decided by code (flags.py), not by the model.
+    if not injection_found:
+        model_reasons = [r for r in model_reasons if not re.search(r"instruction", r, re.I)]
+    if model_flag and not model_reasons:
+        model_flag = False  # a flag with no remaining reason is not kept
     reasons = context["text_flags"] + context["unclear_checks"] + reasons
     for r in model_reasons:
         if r not in reasons:
